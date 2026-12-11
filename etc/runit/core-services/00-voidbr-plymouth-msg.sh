@@ -8,29 +8,47 @@
 command -v plymouth >/dev/null 2>&1 || return 0
 plymouth --ping 2>/dev/null || return 0
 
+# Idioma do sistema (/etc/locale.conf), lido uma vez: no stage 1 do runit
+# o LANG ainda não está no ambiente. Só vale dentro de _voidbr_plymouth_text,
+# que roda num subshell (o $(...) do msg()), então não muda o idioma dos
+# outros scripts do boot.
+_voidbr_plymouth_lang=$( . /etc/locale.conf 2>/dev/null; printf '%s' "${LANG:-}")
+_voidbr_plymouth_language=$( . /etc/locale.conf 2>/dev/null; printf '%s' "${LANGUAGE:-}")
+
 _voidbr_plymouth_text() {
+	export TEXTDOMAINDIR=/usr/share/locale TEXTDOMAIN=00-voidbr-plymouth-msg
+	[ -n "$_voidbr_plymouth_lang" ] && export LANG="$_voidbr_plymouth_lang"
+	[ -n "$_voidbr_plymouth_language" ] && export LANGUAGE="$_voidbr_plymouth_language"
+	unset LC_ALL LC_MESSAGES
+	# A fonte que o plymouth leva no initramfs pode não ter as letras de
+	# japonês, coreano e chinês: nesses idiomas o splash fica em inglês.
+	case "${LANGUAGE:-$LANG}" in
+	ja* | ko* | zh*) export LANGUAGE=en ;;
+	esac
+	command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
 	case "$1" in
-	"Mounting pseudo-filesystems"*) echo "Montando pseudo-sistemas de arquivos..." ;;
-	"Loading kernel modules"*) echo "Carregando módulos do kernel..." ;;
-	"Starting udev"*) echo "Detectando dispositivos..." ;;
-	"Setting up TTYs font"*) echo "Configurando fonte do console..." ;;
-	"Setting up keymap"*) echo "Configurando teclado..." ;;
-	"Setting up RTC"*) echo "Ajustando relógio..." ;;
-	"Activating encrypted devices"*) echo "Ativando discos criptografados..." ;;
-	"Activating LVM"*) echo "Ativando volumes LVM..." ;;
-	"Activating btrfs"*) echo "Ativando dispositivos btrfs..." ;;
-	"Activating software RAID"*|"Activating dmraid"*) echo "Ativando RAID..." ;;
-	"Checking filesystems"*) echo "Verificando sistemas de arquivos..." ;;
-	"Mounting rootfs read-write"*) echo "Montando a raiz para leitura e escrita..." ;;
-	"Mounting all non-network"*) echo "Montando sistemas de arquivos..." ;;
-	*ZFS*) echo "Preparando ZFS..." ;;
-	"Initializing swap"*) echo "Ativando swap..." ;;
-	"Seeding random"*) echo "Inicializando gerador aleatório..." ;;
-	"Setting up loopback"*) echo "Configurando rede local..." ;;
-	"Setting up hostname"*) echo "Definindo nome da máquina..." ;;
-	"Setting up timezone"*) echo "Definindo fuso horário..." ;;
-	"Loading sysctl"*) echo "Aplicando configurações do kernel..." ;;
-	*) echo "$1" ;;
+	"Mounting pseudo-filesystems"*) gettext 'Montando pseudo-sistemas de arquivos...' ;;
+	"Loading kernel modules"*) gettext 'Carregando módulos do kernel...' ;;
+	"Starting udev"*) gettext 'Detectando dispositivos...' ;;
+	"Setting up TTYs font"*) gettext 'Configurando fonte do console...' ;;
+	"Setting up keymap"*) gettext 'Configurando teclado...' ;;
+	"Setting up RTC"*) gettext 'Ajustando relógio...' ;;
+	"Activating encrypted devices"*) gettext 'Ativando discos criptografados...' ;;
+	"Activating LVM"*) gettext 'Ativando volumes LVM...' ;;
+	"Activating btrfs"*) gettext 'Ativando dispositivos btrfs...' ;;
+	"Activating software RAID"*|"Activating dmraid"*) gettext 'Ativando RAID...' ;;
+	"Checking filesystems"*) gettext 'Verificando sistemas de arquivos...' ;;
+	"Mounting rootfs read-write"*) gettext 'Montando a raiz para leitura e escrita...' ;;
+	"Mounting all non-network"*) gettext 'Montando sistemas de arquivos...' ;;
+	*ZFS*) gettext 'Preparando ZFS...' ;;
+	"Initializing swap"*) gettext 'Ativando swap...' ;;
+	"Seeding random"*) gettext 'Inicializando gerador aleatório...' ;;
+	"Setting up loopback"*) gettext 'Configurando rede local...' ;;
+	"Setting up hostname"*) gettext 'Definindo nome da máquina...' ;;
+	"Setting up timezone"*) gettext 'Definindo fuso horário...' ;;
+	"Loading sysctl"*) gettext 'Aplicando configurações do kernel...' ;;
+	*) printf '%s' "$1" ;;
 	esac
 }
 

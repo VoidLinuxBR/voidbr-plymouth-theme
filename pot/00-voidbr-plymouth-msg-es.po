@@ -1,0 +1,95 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the 00-voidbr-plymouth-msg package.
+msgid ""
+msgstr ""
+"Project-Id-Version: 00-voidbr-plymouth-msg\n"
+"POT-Creation-Date: 2026-12-11 05:41-0400\n"
+"PO-Revision-Date: 2026-12-11 05:41-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:26
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "Montando pseudosistemas de archivos..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:27
+msgid "Carregando módulos do kernel..."
+msgstr "Cargando módulos del kernel..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:28
+msgid "Detectando dispositivos..."
+msgstr "Detectando dispositivos..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:29
+msgid "Configurando fonte do console..."
+msgstr "Configurando la fuente de la consola..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:30
+msgid "Configurando teclado..."
+msgstr "Configurando el teclado..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:31
+msgid "Ajustando relógio..."
+msgstr "Ajustando el reloj..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:32
+msgid "Ativando discos criptografados..."
+msgstr "Activando discos cifrados..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:33
+msgid "Ativando volumes LVM..."
+msgstr "Activando volúmenes LVM..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:34
+msgid "Ativando dispositivos btrfs..."
+msgstr "Activando dispositivos btrfs..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:35
+msgid "Ativando RAID..."
+msgstr "Activando RAID..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:36
+msgid "Verificando sistemas de arquivos..."
+msgstr "Comprobando sistemas de archivos..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:37
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "Montando la raíz en lectura y escritura..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:38
+msgid "Montando sistemas de arquivos..."
+msgstr "Montando sistemas de archivos..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:39
+msgid "Preparando ZFS..."
+msgstr "Preparando ZFS..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:40
+msgid "Ativando swap..."
+msgstr "Activando swap..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:41
+msgid "Inicializando gerador aleatório..."
+msgstr "Inicializando el generador aleatorio..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:42
+msgid "Configurando rede local..."
+msgstr "Configurando la red local..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:43
+msgid "Definindo nome da máquina..."
+msgstr "Estableciendo el nombre del equipo..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:44
+msgid "Definindo fuso horário..."
+msgstr "Estableciendo la zona horaria..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:45
+msgid "Aplicando configurações do kernel..."
+msgstr "Aplicando la configuración del kernel..."

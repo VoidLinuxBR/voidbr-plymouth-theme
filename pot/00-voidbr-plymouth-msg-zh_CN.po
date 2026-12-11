@@ -1,0 +1,95 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the 00-voidbr-plymouth-msg package.
+msgid ""
+msgstr ""
+"Project-Id-Version: 00-voidbr-plymouth-msg\n"
+"POT-Creation-Date: 2026-12-11 05:41-0400\n"
+"PO-Revision-Date: 2026-12-11 05:41-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:26
+msgid "Montando pseudo-sistemas de arquivos..."
+msgstr "正在挂载伪文件系统..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:27
+msgid "Carregando módulos do kernel..."
+msgstr "正在加载内核模块..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:28
+msgid "Detectando dispositivos..."
+msgstr "正在检测设备..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:29
+msgid "Configurando fonte do console..."
+msgstr "正在设置控制台字体..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:30
+msgid "Configurando teclado..."
+msgstr "正在设置键盘..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:31
+msgid "Ajustando relógio..."
+msgstr "正在校准时钟..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:32
+msgid "Ativando discos criptografados..."
+msgstr "正在激活加密磁盘..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:33
+msgid "Ativando volumes LVM..."
+msgstr "正在激活 LVM 卷..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:34
+msgid "Ativando dispositivos btrfs..."
+msgstr "正在激活 btrfs 设备..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:35
+msgid "Ativando RAID..."
+msgstr "正在激活 RAID..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:36
+msgid "Verificando sistemas de arquivos..."
+msgstr "正在检查文件系统..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:37
+msgid "Montando a raiz para leitura e escrita..."
+msgstr "正在以读写方式挂载根分区..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:38
+msgid "Montando sistemas de arquivos..."
+msgstr "正在挂载文件系统..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:39
+msgid "Preparando ZFS..."
+msgstr "正在准备 ZFS..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:40
+msgid "Ativando swap..."
+msgstr "正在启用交换空间..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:41
+msgid "Inicializando gerador aleatório..."
+msgstr "正在初始化随机数生成器..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:42
+msgid "Configurando rede local..."
+msgstr "正在设置本地网络..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:43
+msgid "Definindo nome da máquina..."
+msgstr "正在设置主机名..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:44
+msgid "Definindo fuso horário..."
+msgstr "正在设置时区..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:45
+msgid "Aplicando configurações do kernel..."
+msgstr "正在应用内核设置..."

@@ -143,7 +143,9 @@ fun display_password_callback(prompt, bullets)
   progress_bar.sprite.SetOpacity(0);
   status_line.sprite.SetOpacity(0);
 
-  if (prompt == "") prompt = "Senha:";
+  # sem gettext no script do plymouth: o texto padrão fica em inglês,
+  # como o do cryptsetup no initramfs
+  if (prompt == "") prompt = "Password:";
   dialog.prompt.image = Image.Text(prompt, 1, 1, 1);
   dialog.prompt.sprite.SetImage(dialog.prompt.image);
   dialog.prompt.sprite.SetPosition(screen_x + (screen_width - dialog.prompt.image.GetWidth()) / 2, dialog.box.y + 8, 11);
