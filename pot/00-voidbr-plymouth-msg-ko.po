@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 00-voidbr-plymouth-msg\n"
-"POT-Creation-Date: 2026-12-11 05:41-0400\n"
-"PO-Revision-Date: 2026-12-11 05:41-0400\n"
+"POT-Creation-Date: 2026-12-11 05:57-0400\n"
+"PO-Revision-Date: 2026-12-11 05:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ko\n"
@@ -14,82 +14,86 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:26
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:32
 msgid "Montando pseudo-sistemas de arquivos..."
 msgstr "가상 파일 시스템을 마운트하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:27
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:33
 msgid "Carregando módulos do kernel..."
 msgstr "커널 모듈을 불러오는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:28
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:34
 msgid "Detectando dispositivos..."
 msgstr "장치를 감지하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:29
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:35
 msgid "Configurando fonte do console..."
 msgstr "콘솔 글꼴을 설정하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:30
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:36
 msgid "Configurando teclado..."
 msgstr "키보드를 설정하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:31
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:37
 msgid "Ajustando relógio..."
 msgstr "시계를 맞추는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:32
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:38
 msgid "Ativando discos criptografados..."
 msgstr "암호화된 디스크를 활성화하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:33
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:39
 msgid "Ativando volumes LVM..."
 msgstr "LVM 볼륨을 활성화하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:34
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:40
 msgid "Ativando dispositivos btrfs..."
 msgstr "btrfs 장치를 활성화하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:35
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:41
 msgid "Ativando RAID..."
 msgstr "RAID를 활성화하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:36
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:42
 msgid "Verificando sistemas de arquivos..."
 msgstr "파일 시스템을 검사하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:37
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:43
+msgid "Remontando a raiz somente para leitura..."
+msgstr "루트를 읽기 전용으로 다시 마운트하는 중..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:44
 msgid "Montando a raiz para leitura e escrita..."
 msgstr "루트를 읽기/쓰기로 마운트하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:38
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:45
 msgid "Montando sistemas de arquivos..."
 msgstr "파일 시스템을 마운트하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:39
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:46
 msgid "Preparando ZFS..."
 msgstr "ZFS를 준비하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:40
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:47
 msgid "Ativando swap..."
 msgstr "스왑을 활성화하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:41
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:48
 msgid "Inicializando gerador aleatório..."
 msgstr "난수 생성기를 초기화하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:42
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:49
 msgid "Configurando rede local..."
 msgstr "로컬 네트워크를 설정하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:43
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:50
 msgid "Definindo nome da máquina..."
 msgstr "호스트 이름을 설정하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:44
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:51
 msgid "Definindo fuso horário..."
 msgstr "시간대를 설정하는 중..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:45
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:52
 msgid "Aplicando configurações do kernel..."
 msgstr "커널 설정을 적용하는 중..."

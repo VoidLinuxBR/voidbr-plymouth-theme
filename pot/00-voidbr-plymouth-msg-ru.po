@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: 00-voidbr-plymouth-msg\n"
-"POT-Creation-Date: 2026-12-11 05:41-0400\n"
-"PO-Revision-Date: 2026-12-11 05:41-0400\n"
+"POT-Creation-Date: 2026-12-11 05:57-0400\n"
+"PO-Revision-Date: 2026-12-11 05:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ru\n"
@@ -14,82 +14,86 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:26
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:32
 msgid "Montando pseudo-sistemas de arquivos..."
 msgstr "Монтирование псевдофайловых систем..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:27
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:33
 msgid "Carregando módulos do kernel..."
 msgstr "Загрузка модулей ядра..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:28
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:34
 msgid "Detectando dispositivos..."
 msgstr "Обнаружение устройств..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:29
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:35
 msgid "Configurando fonte do console..."
 msgstr "Настройка шрифта консоли..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:30
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:36
 msgid "Configurando teclado..."
 msgstr "Настройка клавиатуры..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:31
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:37
 msgid "Ajustando relógio..."
 msgstr "Настройка часов..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:32
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:38
 msgid "Ativando discos criptografados..."
 msgstr "Подключение зашифрованных дисков..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:33
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:39
 msgid "Ativando volumes LVM..."
 msgstr "Активация томов LVM..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:34
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:40
 msgid "Ativando dispositivos btrfs..."
 msgstr "Активация устройств btrfs..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:35
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:41
 msgid "Ativando RAID..."
 msgstr "Активация RAID..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:36
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:42
 msgid "Verificando sistemas de arquivos..."
 msgstr "Проверка файловых систем..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:37
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:43
+msgid "Remontando a raiz somente para leitura..."
+msgstr "Перемонтирование корня только для чтения..."
+
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:44
 msgid "Montando a raiz para leitura e escrita..."
 msgstr "Монтирование корня для чтения и записи..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:38
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:45
 msgid "Montando sistemas de arquivos..."
 msgstr "Монтирование файловых систем..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:39
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:46
 msgid "Preparando ZFS..."
 msgstr "Подготовка ZFS..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:40
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:47
 msgid "Ativando swap..."
 msgstr "Включение подкачки..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:41
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:48
 msgid "Inicializando gerador aleatório..."
 msgstr "Инициализация генератора случайных чисел..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:42
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:49
 msgid "Configurando rede local..."
 msgstr "Настройка локальной сети..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:43
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:50
 msgid "Definindo nome da máquina..."
 msgstr "Установка имени компьютера..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:44
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:51
 msgid "Definindo fuso horário..."
 msgstr "Установка часового пояса..."
 
-#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:45
+#: /home/claude/voidbr-plymouth-theme/etc/runit/core-services/00-voidbr-plymouth-msg.sh:52
 msgid "Aplicando configurações do kernel..."
 msgstr "Применение настроек ядра..."

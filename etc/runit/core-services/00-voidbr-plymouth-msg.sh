@@ -3,7 +3,8 @@
 #
 # Os core-services são carregados com '.' no mesmo shell do /etc/runit/1,
 # então redefinir msg() aqui vale para todos os scripts seguintes do stage 1.
-# Cada mensagem continua indo pro console e também vai pra linha de status do splash.
+# Cada mensagem continua indo pro console; as conhecidas também vão, traduzidas,
+# pra linha de status do splash (a última fica até chegar outra).
 
 command -v plymouth >/dev/null 2>&1 || return 0
 plymouth --ping 2>/dev/null || return 0
@@ -39,6 +40,7 @@ _voidbr_plymouth_text() {
 	"Activating btrfs"*) gettext 'Ativando dispositivos btrfs...' ;;
 	"Activating software RAID"*|"Activating dmraid"*) gettext 'Ativando RAID...' ;;
 	"Checking filesystems"*) gettext 'Verificando sistemas de arquivos...' ;;
+	"Remounting rootfs read-only"*) gettext 'Remontando a raiz somente para leitura...' ;;
 	"Mounting rootfs read-write"*) gettext 'Montando a raiz para leitura e escrita...' ;;
 	"Mounting all non-network"*) gettext 'Montando sistemas de arquivos...' ;;
 	*ZFS*) gettext 'Preparando ZFS...' ;;
@@ -48,12 +50,14 @@ _voidbr_plymouth_text() {
 	"Setting up hostname"*) gettext 'Definindo nome da máquina...' ;;
 	"Setting up timezone"*) gettext 'Definindo fuso horário...' ;;
 	"Loading sysctl"*) gettext 'Aplicando configurações do kernel...' ;;
-	*) printf '%s' "$1" ;;
+	# o resto (ex.: "Executando X.sh" do /etc/runit/1) fica só no console
+	*) return 1 ;;
 	esac
 }
 
-# mesmo formato do msg() original do /etc/runit/functions
+# mesmo formato do msg() do /etc/runit/functions do VoidBR
 msg() {
-	printf "\033[1m=> $@\033[m\n"
-	plymouth display-message --text="$(_voidbr_plymouth_text "$*")" 2>/dev/null
+	printf "[${bright_cyan}⛭]$*${rst}\n"
+	_voidbr_plymouth_t=$(_voidbr_plymouth_text "$*") &&
+		plymouth display-message --text="$_voidbr_plymouth_t" 2>/dev/null
 }
